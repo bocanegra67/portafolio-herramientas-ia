@@ -9,6 +9,3 @@ Estudio Ingeniería en IA y me mucho interesa el **el crecimiento exponencial  q
 ## Prácticas- [Práctica 3: README del proyecto](practica-3/README.md)
 ## Mi proyecto [Repositorio del equipo A1](https://github.com/mnolotajo/1050--equipo67---proyecto-)
 github: bocanegra67
-
-
-
