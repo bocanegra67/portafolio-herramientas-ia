@@ -8,4 +8,3 @@
 | `git commit -m` | Guardar una foto con un mensaje |
 
 
-
